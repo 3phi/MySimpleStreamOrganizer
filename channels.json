@@ -51,7 +51,6 @@
     {"handle": "@Finanzfluss", "id": "UCeARcCUiZg79SQQ-2_XNlXQ", "name": "Finanzfluss", "category": "gesellschaft", "status": "active"},
     {"handle": "@Finanztip", "id": "UC-muQylmRx61Mt6U1oDSEVA", "name": "Finanztip", "category": "gesellschaft", "status": "active"},
     {"handle": "@LastWeekTonight", "id": "UC3XTzVzaHQEd30rQbuvCtTQ", "name": "LastWeekTonight", "category": "gesellschaft", "status": "active"},
-    {"handle": "@bjornnyland", "id": "UCG1QcV31eoSaX4rE8avQL4A", "name": "Bjørn Nyland", "category": "tech", "status": "suggested", "reason": "Unabhängige E-Auto-Reichweiten- & Ladetests"},
     {"handle": "@der8auer", "id": "UCYAg4bYdyqENxEyHUX7t1FA", "name": "der8auer", "category": "tech", "status": "suggested", "reason": "PC-Hardware auf Deutsch – passt zu c't 3003 & LTT"},
     {"handle": "@HardwareHaven", "id": "UCgdTVe88YVSrOZ9qKumhULQ", "name": "Hardware Haven", "category": "tech", "status": "suggested", "reason": "Homeserver-Hardware mit Verbrauchsmessung – passt zu Jeff Geerling"},
     {"handle": "@mediacccde", "id": "UC2TXq_t06Hjdr2g_KdKpHQg", "name": "media.ccc.de", "category": "tech", "status": "suggested", "reason": "CCC-Vorträge zu Security & Technik – tief, ohne Marketing"},
@@ -127,6 +126,7 @@
     {"handle": "@Wendoverproductions", "id": "UC9RM-iSvTu1uPJb8X5yp3EQ", "name": "Wendover Productions", "category": "gesellschaft", "status": "suggested", "reason": "Horizont: Logistik & Infrastruktur – wie die Welt funktioniert"},
     {"handle": "@ZDFMagazinRoyale", "id": "UCNNEMxGKV1LsKZRt4vaIbvw", "name": "ZDF MAGAZIN ROYALE", "category": "gesellschaft", "status": "suggested", "reason": "Satire mit Recherche – deutsches Pendant zu Last Week Tonight"},
     {"handle": "@EverythingSmartHome", "id": "UCrVLgIniVg6jW38uVqDRIiQ", "name": "Everything Smart Home", "category": "tech", "status": "parked", "reason": "Home Assistant: Neuerungen & Projekte"},
+    {"handle": "@bjornnyland", "id": "UCG1QcV31eoSaX4rE8avQL4A", "name": "Bjørn Nyland", "category": "tech", "status": "rejected", "reason": "Unabhängige E-Auto-Reichweiten- & Ladetests"},
     {"handle": "@JonasWinkler", "id": "UCy2Vejpl6vpeJi_hsUt9p0Q", "name": "Jonas Winkler", "category": "maker", "status": "rejected", "reason": "Deutscher Maker mit viel 3D-Druck – passt zu mpoxDE"}
   ]
 }
