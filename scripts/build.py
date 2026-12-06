@@ -26,6 +26,8 @@ CONFIG = ROOT / "channels.json"
 OUT = ROOT / "site" / "data.json"
 
 STATUSES = ("active", "suggested", "parked", "rejected")
+TIERS = ("gold", "silver", "bronze")   # Feinsortierung im Feed
+DEFAULT_TIER = "bronze"
 FETCHABLE = ("active", "suggested", "parked")       # "rejected" wird nie geladen
 VIDEOS_PER_CHANNEL = 5
 MAX_OPS = 300
@@ -132,7 +134,7 @@ def save_config(cfg: dict) -> None:
     cat_order = {c["id"]: i for i, c in enumerate(cfg["categories"])}
     chans = sorted(cfg["channels"], key=lambda c: (order[c["status"]], cat_order.get(c["category"], 99),
                                                     c.get("name", c.get("handle", "")).casefold()))
-    keys = ("handle", "id", "name", "category", "status", "reason")
+    keys = ("handle", "id", "name", "category", "status", "tier", "reason")
     lines = ["{", '  "categories": [']
     lines += [f"    {json.dumps(c, ensure_ascii=False)}," for c in cfg["categories"]]
     lines[-1] = lines[-1].rstrip(",")
@@ -164,7 +166,7 @@ def apply_ops(cfg: dict, raw: str) -> bool:
         if not isinstance(op, dict):
             continue
         cid, handle = op.get("id"), op.get("handle")
-        status, category = op.get("status"), op.get("category")
+        status, category, tier = op.get("status"), op.get("category"), op.get("tier")
         if cid is not None and not (isinstance(cid, str) and ID_RE.match(cid)):
             continue
         if handle is not None and not (isinstance(handle, str) and HANDLE_RE.match(handle)):
@@ -172,6 +174,8 @@ def apply_ops(cfg: dict, raw: str) -> bool:
         if status is not None and status not in STATUSES:
             continue
         if category is not None and category not in cats:
+            continue
+        if tier is not None and tier not in TIERS:
             continue
         ch = (cid and by_id.get(cid)) or (handle and by_handle.get(handle.lower()))
         if ch is None:
@@ -183,6 +187,8 @@ def apply_ops(cfg: dict, raw: str) -> bool:
             added += 1
             ch = {"handle": handle, "id": cid, "category": category or cfg["categories"][-1]["id"],
                   "status": status or "active"}
+            if tier:
+                ch["tier"] = tier
             cfg["channels"].append(ch)
             if cid:
                 by_id[cid] = ch
@@ -191,13 +197,23 @@ def apply_ops(cfg: dict, raw: str) -> bool:
             log(f"NEU     {handle or cid}")
             changed = True
             continue
-        for key, val in (("status", status), ("category", category)):
+        for key, val in (("status", status), ("category", category), ("tier", tier)):
             if val and ch.get(key) != val:
                 log(f"ÄNDERUNG {ch.get('name') or ch.get('handle')}: {key} {ch.get(key)} -> {val}")
                 ch[key] = val
                 changed = True
         if ch.get("status") == "active":
             ch.pop("reason", None)   # Begründung nur für Vorschläge relevant
+    return changed
+
+
+def ensure_tiers(cfg: dict) -> bool:
+    """Jeder Feed-Kanal braucht ein Tier; fehlend oder ungültig -> Bronze."""
+    changed = False
+    for ch in cfg["channels"]:
+        if ch["status"] == "active" and ch.get("tier") not in TIERS:
+            ch["tier"] = DEFAULT_TIER
+            changed = True
     return changed
 
 
@@ -240,6 +256,7 @@ def main() -> int:
     cfg = load_config()
     changed = apply_ops(cfg, os.environ.get("OPS", ""))
     changed |= resolve_missing(cfg)
+    changed |= ensure_tiers(cfg)
     scope = parse_scope(os.environ.get("SCOPE", "active"))
 
     prev = {}
