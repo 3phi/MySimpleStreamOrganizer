@@ -179,7 +179,6 @@
     {"handle": "@ModBotArmy", "id": "UCCS6ZRelvETSbA53xFEsa6w", "name": "ModBot", "category": "maker", "status": "suggested", "reason": "3D-Druck-Projekte und Tipps"},
     {"handle": "@parktool", "id": "UCzaZ1sPWEuZN-I8_XT6AH8g", "name": "Park Tool", "category": "maker", "status": "suggested", "reason": "Fahrradwartung Schritt für Schritt"},
     {"handle": "@ProjectFarm", "id": "UC2rzsm1Qi6N1X-wuOg_p0Ng", "name": "Project Farm", "category": "maker", "status": "suggested", "reason": "Werkzeug-Vergleichstests mit Messwerten"},
-    {"handle": "@Prusa3D", "id": "UCLHAxAdvAKJY0niRJZRYMvg", "name": "Prusa 3D", "category": "maker", "status": "suggested", "reason": "3D-Druck-Wissen vom Hersteller"},
     {"handle": "@StuffMadeHere", "id": "UCj1VqrHhDte54oLgPG4xpuQ", "name": "Stuff Made Here", "category": "maker", "status": "suggested", "reason": "Ingenieursprojekte – passt zu Colin Furze"},
     {"handle": "@TeachingTech", "id": "UCbgBDBrwsikmtoLqtpc59Bw", "name": "Teaching Tech", "category": "maker", "status": "suggested", "reason": "3D-Druck-Kalibrierung und Upgrades"},
     {"handle": "@ThisOldTony", "id": "UC5NO8MgTQKHAWXp6z8Xl7yQ", "name": "This Old Tony", "category": "maker", "status": "suggested", "reason": "Metallbearbeitung mit Humor"},
@@ -230,6 +229,7 @@
     {"handle": "@EverythingSmartHome", "id": "UCrVLgIniVg6jW38uVqDRIiQ", "name": "Everything Smart Home", "category": "tech", "status": "parked", "reason": "Home Assistant: Neuerungen & Projekte"},
     {"handle": "@bjornnyland", "id": "UCG1QcV31eoSaX4rE8avQL4A", "name": "Bjørn Nyland", "category": "tech", "status": "rejected", "reason": "Unabhängige E-Auto-Reichweiten- & Ladetests"},
     {"handle": "@BambuLab", "id": "UCDF3Sd2LNAsa-nKD17Jq3mw", "name": "Bambu Lab", "category": "maker", "status": "rejected", "reason": "Bambu Lab: Updates und Tipps"},
-    {"handle": "@JonasWinkler", "id": "UCy2Vejpl6vpeJi_hsUt9p0Q", "name": "Jonas Winkler", "category": "maker", "status": "rejected", "reason": "Deutscher Maker mit viel 3D-Druck – passt zu mpoxDE"}
+    {"handle": "@JonasWinkler", "id": "UCy2Vejpl6vpeJi_hsUt9p0Q", "name": "Jonas Winkler", "category": "maker", "status": "rejected", "reason": "Deutscher Maker mit viel 3D-Druck – passt zu mpoxDE"},
+    {"handle": "@Prusa3D", "id": "UCLHAxAdvAKJY0niRJZRYMvg", "name": "Prusa 3D", "category": "maker", "status": "rejected", "reason": "3D-Druck-Wissen vom Hersteller"}
   ]
 }
