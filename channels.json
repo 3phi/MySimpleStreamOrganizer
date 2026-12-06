@@ -172,7 +172,6 @@
     {"handle": "@BBCEarth", "id": "UCwmZiChSryoWQCZMIQezgTg", "name": "BBC Earth", "category": "natur", "status": "suggested", "reason": "Natur-Dokus"},
     {"handle": "@HuwRichards", "id": "UCeaKRrrpWiQFJJmiuon2WoQ", "name": "Huw Richards", "category": "natur", "status": "suggested", "reason": "Naturnah gärtnern"},
     {"handle": "@tested", "id": "UCiDJtJKMICpb9B1qf7qjEOA", "name": "Adam Savage’s Tested", "category": "maker", "status": "suggested", "reason": "Adam Savage und sein Workshop"},
-    {"handle": "@BambuLab", "id": "UCDF3Sd2LNAsa-nKD17Jq3mw", "name": "Bambu Lab", "category": "maker", "status": "suggested", "reason": "Bambu Lab: Updates und Tipps"},
     {"handle": "@BlondiHacks", "id": "UC7Jf7t6BL4e74O53dL6arSw", "name": "Blondihacks", "category": "maker", "status": "suggested", "reason": "Werkstatt und Drehbank für Einsteiger"},
     {"handle": "@ClickSpring", "id": "UCworsKCR-Sx6R6-BnIjS2MA", "name": "Clickspring", "category": "maker", "status": "suggested", "reason": "Uhrmacher-Präzision – meditativ"},
     {"handle": "@DIYPerks", "id": "UCUQo7nzH1sXVpzL92VesANw", "name": "DIY Perks", "category": "maker", "status": "suggested", "reason": "Clevere Bastelprojekte"},
@@ -230,6 +229,7 @@
     {"handle": "@ZDFMagazinRoyale", "id": "UCNNEMxGKV1LsKZRt4vaIbvw", "name": "ZDF MAGAZIN ROYALE", "category": "gesellschaft", "status": "suggested", "reason": "Satire mit Recherche – deutsches Pendant zu Last Week Tonight"},
     {"handle": "@EverythingSmartHome", "id": "UCrVLgIniVg6jW38uVqDRIiQ", "name": "Everything Smart Home", "category": "tech", "status": "parked", "reason": "Home Assistant: Neuerungen & Projekte"},
     {"handle": "@bjornnyland", "id": "UCG1QcV31eoSaX4rE8avQL4A", "name": "Bjørn Nyland", "category": "tech", "status": "rejected", "reason": "Unabhängige E-Auto-Reichweiten- & Ladetests"},
+    {"handle": "@BambuLab", "id": "UCDF3Sd2LNAsa-nKD17Jq3mw", "name": "Bambu Lab", "category": "maker", "status": "rejected", "reason": "Bambu Lab: Updates und Tipps"},
     {"handle": "@JonasWinkler", "id": "UCy2Vejpl6vpeJi_hsUt9p0Q", "name": "Jonas Winkler", "category": "maker", "status": "rejected", "reason": "Deutscher Maker mit viel 3D-Druck – passt zu mpoxDE"}
   ]
 }
