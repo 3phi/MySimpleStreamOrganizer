@@ -26,7 +26,7 @@
     {"handle": "@ShortCircuit", "id": "UCdBK94H6oZT2Q7l0-b0xmMg", "name": "ShortCircuit", "category": "tech", "status": "active", "tier": "bronze"},
     {"handle": "@spielundzeug", "id": "UCM1jNA8DM90LE4ywxBe8RmA", "name": "Spiel und Zeug", "category": "tech", "status": "active", "tier": "bronze"},
     {"handle": "@NateBJones", "id": "UC0C-17n9iuUQPylguM1d-lQ", "name": "AI News & Strategy Daily | Nate B Jones", "category": "software", "status": "active", "tier": "bronze"},
-    {"handle": "@Computerphile", "id": "UC9-y-6csu5WGm29I7JiwpnA", "name": "Computerphile", "category": "software", "status": "active", "tier": "bronze"},
+    {"handle": "@Computerphile", "id": "UC9-y-6csu5WGm29I7JiwpnA", "name": "Computerphile", "category": "software", "status": "active", "tier": "silver"},
     {"handle": "@DwarkeshPatel", "id": "UCXl4i9dYBrFOabk0xGmbkRA", "name": "Dwarkesh Patel", "category": "software", "status": "active", "tier": "bronze"},
     {"handle": "@Fireship", "id": "UCsBjURrPoezykLs9EqgamOA", "name": "Fireship", "category": "software", "status": "active", "tier": "gold"},
     {"handle": "@GoogleDeepMind", "id": "UCP7jMXSY2xbc3KCAE0MHQ-A", "name": "Google DeepMind", "category": "software", "status": "active", "tier": "bronze"},
