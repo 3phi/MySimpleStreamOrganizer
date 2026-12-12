@@ -97,7 +97,6 @@
     {"handle": "@MachineLearningStreetTalk", "id": "UCMLtBahI5DMrt0NPvDSoIRQ", "name": "Machine Learning Street Talk", "category": "software", "status": "suggested", "reason": "Lange Forschergespräche, skeptisch gegenüber reinem Scaling"},
     {"handle": "@NoBoilerplate", "id": "UCUMwY9iS8oMyWDYIe6_RmoA", "name": "No Boilerplate", "category": "software", "status": "suggested", "reason": "Rust und gutes Software-Design kompakt"},
     {"handle": "@samwitteveenai", "id": "UC55ODQSvARtgSyc8ThfiepQ", "name": "Sam Witteveen", "category": "software", "status": "suggested", "reason": "Agenten und LLM-Tools praxisnah"},
-    {"handle": "@sapdevs", "id": "UCNfmelKDrvRmjYwSi9yvrMg", "name": "SAP Developers", "category": "software", "status": "suggested", "reason": "Wöchentliche SAP Developer News – BTP, ABAP, MCP"},
     {"handle": "@statquest", "id": "UCtYLUTtgS3k1Fg4y5tAhLbw", "name": "StatQuest with Josh Starmer", "category": "software", "status": "suggested", "reason": "Statistik und ML ohne Fachchinesisch"},
     {"handle": "@PragmaticEngineer", "id": "UCPbwhExawYrn9xxI21TFfyw", "name": "The Pragmatic Engineer", "category": "software", "status": "suggested", "reason": "Wie Tech-Firmen wirklich arbeiten"},
     {"handle": "@WelchLabs", "id": "UConVfxXodg78Tzh5nNu85Ew", "name": "Welch Labs", "category": "software", "status": "suggested", "reason": "KI und Mathematik visuell erklärt"},
@@ -232,6 +231,7 @@
     {"handle": "@EverythingSmartHome", "id": "UCrVLgIniVg6jW38uVqDRIiQ", "name": "Everything Smart Home", "category": "tech", "status": "parked", "reason": "Home Assistant: Neuerungen & Projekte"},
     {"handle": "@stan-made-it", "id": "UCjWNRAWcBGk6yX8xcLUjN2w", "name": "Stan Made It", "category": "maker", "status": "parked", "tier": "bronze"},
     {"handle": "@bjornnyland", "id": "UCG1QcV31eoSaX4rE8avQL4A", "name": "Bjørn Nyland", "category": "tech", "status": "rejected", "reason": "Unabhängige E-Auto-Reichweiten- & Ladetests"},
+    {"handle": "@sapdevs", "id": "UCNfmelKDrvRmjYwSi9yvrMg", "name": "SAP Developers", "category": "software", "status": "rejected", "reason": "Wöchentliche SAP Developer News – BTP, ABAP, MCP"},
     {"handle": "@BambuLab", "id": "UCDF3Sd2LNAsa-nKD17Jq3mw", "name": "Bambu Lab", "category": "maker", "status": "rejected", "reason": "Bambu Lab: Updates und Tipps"},
     {"handle": "@JonasWinkler", "id": "UCy2Vejpl6vpeJi_hsUt9p0Q", "name": "Jonas Winkler", "category": "maker", "status": "rejected", "reason": "Deutscher Maker mit viel 3D-Druck – passt zu mpoxDE"},
     {"handle": "@Prusa3D", "id": "UCLHAxAdvAKJY0niRJZRYMvg", "name": "Prusa 3D", "category": "maker", "status": "rejected", "reason": "3D-Druck-Wissen vom Hersteller"}
